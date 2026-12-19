@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+Uploaded_Resumes/*
+!Uploaded_Resumes/.gitkeep
