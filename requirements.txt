@@ -39,4 +39,5 @@ scikit-learn==1.4.2
 
 protobuf==4.25.3
 
-watchdog==4.0.0`npyarrow==17.0.0
+watchdog==4.0.0
+pyarrow==17.0.0
